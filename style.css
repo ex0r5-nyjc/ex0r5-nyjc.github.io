@@ -10,7 +10,7 @@ body{
 }
 
 #banner{
-  background-color: #8a2c2c;
+  background-color: #ff0000;
   padding: 40px;
   text-align: center;
 }
@@ -33,7 +33,7 @@ body{
 }
 
 h2{
-  color: #8a2c2c;
+  color: #cf1919;
   border-bottom: 2px solid #8a2c2c;
 }
 
