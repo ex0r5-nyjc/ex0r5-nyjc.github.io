@@ -10,13 +10,13 @@ body{
 }
 
 #banner{
-  background-color: #ff0000;
+  background-color: #8a2c2c;
   padding: 40px;
   text-align: center;
 }
 #banner h1{
   color: #ffffff;
-  font-size: 72px;
+  font-size: 60px;
   margin: 0;
 }
 #banner p{
@@ -33,9 +33,9 @@ body{
 }
 
 h2{
-  color: #cf1919;
+  color: #8a2c2c;
   border-bottom: 2px solid #8a2c2c;
-  font-size: 48px;
+  font-size: 35px;
 }
 
 a{
