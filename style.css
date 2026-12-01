@@ -54,3 +54,13 @@ th, td{
   padding: 10px;
   text-align: left;
 }
+
+#emphasis{
+  font-weight: bold;
+  font-style: italic;
+  color: #8a2c2c;
+}
+
+#fade{
+  color: #474747;
+}
