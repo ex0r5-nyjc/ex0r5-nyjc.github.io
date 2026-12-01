@@ -51,4 +51,5 @@ table{
 th, td{
   border: 1px solid #909090;
   padding: 10px;
+  text-align: left;
 }
