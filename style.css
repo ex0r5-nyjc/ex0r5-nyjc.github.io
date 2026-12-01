@@ -16,7 +16,7 @@ body{
 }
 #banner h1{
   color: #ffffff;
-  font-size: 40px;
+  font-size: 72px;
   margin: 0;
 }
 #banner p{
@@ -35,6 +35,7 @@ body{
 h2{
   color: #cf1919;
   border-bottom: 2px solid #8a2c2c;
+  font-size: 48px;
 }
 
 a{
